@@ -26,6 +26,7 @@ Esta seção descreve as diversas fases, tarefas e atividades que compreendem o 
 # 3 ESTRUTURA ANALÍTICA DO PROJETO
 Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão hierárquica do trabalho do projeto em partes menores, mais facilmente gerenciáveis. Nela, está organizado o que deve ser feito para produzir as entregas do projeto.
 
+![EAP_EntreNos](https://user-images.githubusercontent.com/105894262/175172539-de85a81a-d9d7-48c2-9654-9ea83def3d18.jpg)
 
 
 
