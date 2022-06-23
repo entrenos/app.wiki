@@ -49,25 +49,16 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 ## 5.1 ATORES
 Esta seção apresenta cada ator que desempenha um papel particular de usuário da aplicação.
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-77891c6e-7fff-ab2e-d2a3-ce2f1f46ec95"><div dir="ltr" style="margin-left:-3.5pt;" align="left">
 
 Ator | Descrição
 -- | --
 Adrian | adulto, trabalha no serviço público e divorciado. Teve x filho(s) com Jeniffer.
 Jeniffer | adulta, advogada, e divorciada. Responsável de x filho(s) com Adrian.
 
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 ## 5.2 REQUISITOS FUNCIONAIS
 Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f889729c-7fff-6247-7635-98dab45459c3"><div dir="ltr" style="margin-left:-3.5pt;" align="left">
 
  * [RF001] Inserir dados em um formulário
 --
@@ -75,6 +66,25 @@ Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
 
 Ator(es): | Adrian e Jeniffer.
 
+
+ * [RF002] Comunicar-se com o outro responsável
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+Ator(es): | Adrian e Jeniffer.
+
+
+
+ * [RF003] Elaborar relatórios
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+Ator(es): | Adrian e Jeniffer.
+
+
+ * [RF004] Alterar informação de um registro
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+Ator(es): | Adrian e Jeniffer.
 
 
 ## 5.3 REQUISITOS NÃO FUNCIONAIS
