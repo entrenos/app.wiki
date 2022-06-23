@@ -69,7 +69,7 @@ Esta seção apresenta as necessidades, características ou funcionalidades espe
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f889729c-7fff-6247-7635-98dab45459c3"><div dir="ltr" style="margin-left:-3.5pt;" align="left">
 
-[RF001] Inserir dados em um formulário
+ * [RF001] Inserir dados em um formulário
 --
 Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
 
