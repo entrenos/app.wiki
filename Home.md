@@ -17,6 +17,9 @@ Esta seção descreve a situação atual do negócio a ser explorado pelo projet
 ## 1.2  BUSINESS MODEL CANVAS
 Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
+![Modelo de Negócio Canvas Entre Nós](https://user-images.githubusercontent.com/105894262/175191454-eba4d511-dfe2-4c77-bfcd-7a90c38c5c44.jpg)
+
+
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
 Esta seção apresenta de maneira detalhada as principais ideias do projeto a ser desenvolvido, destacando as principais funcionalidades que caracterizam o sistema.
 
