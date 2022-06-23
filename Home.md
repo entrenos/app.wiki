@@ -72,6 +72,7 @@ Esta seção apresenta as necessidades, características ou funcionalidades espe
 [RF001] Inserir dados em um formulário
 --
 Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
 Ator(es): | Adrian e Jeniffer.
 
 </div></b><!--EndFragment-->
