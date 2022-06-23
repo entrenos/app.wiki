@@ -7,7 +7,7 @@ Esta seção tem por objetivo documentar o projeto referente ao trabalho de conc
 Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
 <Nesta seção são descritos, em linhas gerais, o cenário atual do negócio a ser impactado pela aplicação e a abordagem do projeto para este cenário, de modo a comunicar seu propósito e importância a todas as pessoas envolvidas. Deve ficar claro o motivo para que os clientes e usuários finais precisam da solução. O objetivo é motivar não apenas esses clientes/usuários como também a própria equipe de desenvolvimento. Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro para falar da situação do negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo, para cada problema identificado.
 
-| O problema é...      | Descreva brevemente o problema identificado e as expectativas do cliente/usuário para sua solução. |
+| O problema é...      | Falta ou má comunicação entre responsáveis com relação aos dependentes. Pretende-se diminuir ou acabar com equívocos, brigas, falta de participação dos responsáveis na vida dos dependentes, mesmo que separados. |
 | ---------------      | -------------------------------------------------------------------------------------------------- |
 | Que afeta...         | Que stakeholders são afetados por este problema? Como?                                             |
 | O impacto disto é... | Que tipo de consequência prática isto ocasiona?                                                    |
