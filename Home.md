@@ -75,9 +75,7 @@ Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
 
 Ator(es): | Adrian e Jeniffer.
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+
 
 ## 5.3 REQUISITOS NÃO FUNCIONAIS
 Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.
