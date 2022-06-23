@@ -78,17 +78,75 @@ Ator(es): | Adrian e Jeniffer.
  * [RF003] Elaborar relatórios
 --
 Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
 Ator(es): | Adrian e Jeniffer.
 
 
  * [RF004] Alterar informação de um registro
 --
 Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+Ator(es): | Adrian e Jeniffer.
+
+ * [RF005] Consultar registros e documentos
+--
+Prioridade: | ☐ | Essencial | X | Importante | ☐ | Desejável
 Ator(es): | Adrian e Jeniffer.
 
 
 ## 5.3 REQUISITOS NÃO FUNCIONAIS
 Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.
+
+
+ * [RNF001] Desempenho
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF002] Disponibilidade
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF003] Segurança
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF004] Usabilidade
+--
+Prioridade: | ☐ | Essencial | X | Importante | ☐ | Desejável
+
+
+ * [RNF005] Compatibilidade
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF006] Padrão
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF007] Legal
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF008] Confiabilidade
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF009] Interface de comunicação
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
+
+ * [RNF010] Documentação
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+
 
 ## 5.4 REGRAS DO NEGÓCIO
 Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional.
