@@ -151,6 +151,17 @@ Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
 ## 5.4 REGRAS DO NEGÓCIO
 Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional.
 
+
+ * [RN001] Benefícios oferecidos
+--
+Prioridade: | ☐ | Essencial | ☐ | Importante | X | Desejável
+
+
+ * [RN002] Estabelecimento de prioridades
+--
+Prioridade: | ☐ | Essencial | X | Importante | ☐ | Desejável
+
+
 # 6 DIAGRAMA DE CASOS DE USO
 Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.
 
