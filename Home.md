@@ -65,6 +65,19 @@ Jeniffer | adulta, advogada, e divorciada. Responsável de x filho(s) com Adrian
 ## 5.2 REQUISITOS FUNCIONAIS
 Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3d26b6d2-7fff-b86e-01e7-38934a59c3e3"><div dir="ltr" style="margin-left:-3.5pt;" align="left">
+
+[RF001] Inserir dados em um formulário
+--
+Prioridade: | X | Essencial | ☐ | Importante | ☐ | Desejável
+Ator(es): | Adrian e Jeniffer.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 ## 5.3 REQUISITOS NÃO FUNCIONAIS
 Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.
 
