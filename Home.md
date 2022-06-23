@@ -9,9 +9,11 @@ Esta seção descreve a situação atual do negócio a ser explorado pelo projet
 
 | O problema é...      | Falta ou má comunicação entre responsáveis com relação aos dependentes. Pretende-se diminuir ou acabar com equívocos, brigas, falta de participação dos responsáveis na vida dos dependentes, mesmo que separados. |
 | ---------------      | -------------------------------------------------------------------------------------------------- |
-| Que afeta...         | Que stakeholders são afetados por este problema? Como?                                             |
-| O impacto disto é... | Que tipo de consequência prática isto ocasiona?                                                    |
-| A solução seria...   | Liste os requisitos esperados da solução a ser construída, relacionados ao problema identificado. Tecnologias específicas para a solução do problema apresentado                                                                                             |
+| Que afeta...         | Responsáveis (pais) pela falta de participação e informações dos dependentes. Dependentes (filhos) pela distância e não convivência diárias com um ou ambos os responsáveis, se sente abandonado com a falta de presença dos responsáveis.|                                           
+|                      |                                                                                                    |
+| O impacto disto é... | Ausência, discussões e distanciamento.                                                    |
+|                      |                                                                                                    |
+| A solução seria...   | Agenda dos dependentes compartilhada, documentação dos dependentes compartilhada, financeiro relacionado exclusivamente ao dependente compartilhada e acordos entre os responsáveis dos dependentes. Aplicativo mobile com agenda, bloco de notas e um repositório de documentos compartilháveis de fácil acesso.                                                                                             |
 
 
 ## 1.2  BUSINESS MODEL CANVAS
@@ -22,6 +24,7 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
 Esta seção apresenta de maneira detalhada as principais ideias do projeto a ser desenvolvido, destacando as principais funcionalidades que caracterizam o sistema.
+* É proposto o desenvolvimento de um aplicativo mobile que vai unificar em uma só ferramenta a agenda do dependente (aulas extras, consultas, aniversários,..), arquivo em nuvem dos seus documentos (RG, CPF, carteira do convênio médico, carteira estudantil,...), Bloco de notas (acordos entre os responsáveis), gastos que cada responsável teve com o dependente em comum e Bibliografia médica do dependente. Todos estas ferramentas em um único aplicativo que separa a responsabilidade, melhora a comunicação e a visualização das responsabilidade de cada responsável.
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
 Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.
