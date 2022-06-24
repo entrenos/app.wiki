@@ -5,7 +5,7 @@ Esta seção tem por objetivo documentar o projeto referente ao trabalho de conc
 
 ## 1.1  MOTIVAÇÃO
 Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
-<Nesta seção são descritos, em linhas gerais, o cenário atual do negócio a ser impactado pela aplicação e a abordagem do projeto para este cenário, de modo a comunicar seu propósito e importância a todas as pessoas envolvidas. Deve ficar claro o motivo para que os clientes e usuários finais precisam da solução. O objetivo é motivar não apenas esses clientes/usuários como também a própria equipe de desenvolvimento. Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro para falar da situação do negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo, para cada problema identificado.
+
 
 | O problema é...      | Falta ou má comunicação entre responsáveis com relação aos dependentes. Pretende-se diminuir ou acabar com equívocos, brigas, falta de participação dos responsáveis na vida dos dependentes, mesmo que separados. |
 | ---------------      | -------------------------------------------------------------------------------------------------- |
@@ -28,6 +28,7 @@ Esta seção apresenta de maneira detalhada as principais ideias do projeto a se
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
 Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.
+![10x10](https://user-images.githubusercontent.com/105894262/175450517-4972dc78-f71c-4b0a-b304-3ad45f7cb81a.jpg)
 
 # 3 ESTRUTURA ANALÍTICA DO PROJETO
 Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão hierárquica do trabalho do projeto em partes menores, mais facilmente gerenciáveis. Nela, está organizado o que deve ser feito para produzir as entregas do projeto.
@@ -38,6 +39,17 @@ Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão h
 
 # 4 CRONOGRAMA INICIAL
 Esta seção apresenta um cronograma inicial para o projeto, destacando quais serão os principais marcos do projeto, o que conterão e quando eles ocorrerão.
+
+| **Fases/Marcos do Projeto** | **Entregáveis** | **Data de Início Prevista** | **Data de Término Prevista** |
+| --------------------------- | --------------- | --------------------------- | ---------------------------- |
+| Comunicação/Iniciação do Projeto              | Ideia, HTML     | Início 1º Semestre (Ago/21) | Final 1º Semestre (Dez/21)   |
+| Planejamento                | Canvas/Esp. de Req. de Negócio | Início 2º Semestre (Mar/22) | Final 1º Semestre (Jul/22)|
+| Modelagem                   | Prototipo Figma | Início 3º Semestre (Ago/22) | Final 3º Semestre (Dez/22)|
+| Construção/Codificação      | Início App      | Início 4º Semestre (Mar/23) | Final 4º Semestre (Jul/22)|
+| Codificação/Teste           | App      | Início 5º Semestre (Ago/23) | Final 5º Semestre (Dez/23)|
+| Implantação                 | App             | Início 6º Semestre (Mar/24) | Final 6º Semestre (Jul/24)|
+
+ 
 
 # 5 ESPECIFICAÇÕES DE REQUISITOS
 Esta seção descreve, de forma organizada os itens que caracterizam a finalidade de uso do sistema como, por exemplo, os atores, os requisitos funcionais (RFs), os requisitos não funcionais (RNFs), as regras de negócio (RNs), as mensagens do sistema (MSGs), os requisitos adiados e o diagrama de casos de uso. O objetivo do documento é fornecer aos desenvolvedores as informações necessárias para o projeto e implementação, assim como para a realização dos testes e homologação da aplicação.
@@ -165,4 +177,12 @@ Prioridade: | ☐ | Essencial | X | Importante | ☐ | Desejável
 # 6 DIAGRAMA DE CASOS DE USO
 Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.
 
+![Diagrama de Classe Entre Nós](https://user-images.githubusercontent.com/105894262/175443390-e357d79d-946e-487d-97ab-5cac522b0cb3.jpg)
+
+
 # 7 REFERÊNCIAS
+* https://www.google.com/search?q=processo+de+desenvolvimento+de+software+exemplo&hl=pt-BR&sxsrf=ALiCzsajxDG5qUz8aBd3xJSkRcbReMu9wg:1656036193503&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiu0LHI_8T4AhUOuZUCHcVxCLAQ_AUoAXoECAEQAw&biw=1920&bih=912&dpr=1&safe=active&ssui=on#imgrc=4h_pk5PhcSToSM
+* https://classroom.google.com/u/1/c/NDY3NTExMjgzNDE1
+* https://astahblog.com/category/diagram/
+*https://sebraecanvas.com/#/
+* https://www.google.com/search?q=persona+software&bih=912&biw=1920&hl=pt-BR&sxsrf=ALiCzsYhDJDMolHdJ0KPt70eH_2lxgtGqQ%3A1656038340352&ei=xCO1YriEFZyr1sQPjPyV0AQ&oq=persona+soft&gs_lcp=Cgdnd3Mtd2l6EAEYADIFCAAQgAQyBQgAEMsBMgUIABDLATIFCAAQywEyBggAEB4QFjIGCAAQHhAWMgYIABAeEBYyBggAEB4QFjIGCAAQHhAWMgYIABAeEBY6BAgjECc6CwgAEIAEELEDEIMBOgsILhCABBCxAxCDAToICAAQsQMQgwE6BAgAEAM6BAguEEM6CggAELEDEIMBEEM6BAgAEEM6CgguEMcBENEDEEM6DgguEIAEELEDEIMBENQCOgcILhCxAxBDOggIABCABBCxAzoLCC4QgAQQsQMQ1AI6BwgAELEDEEM6CAguEIAEELEDOg0IABCABBCxAxBGEPkBOggILhCABBDUAjoFCC4QgAQ6BwgAEAoQywFKBAhBGABKBAhGGABQAFiLJWDMOGgAcAB4AIABxgGIAbUOkgEEMC4xMpgBAKABAcABAQ&sclient=gws-wiz&safe=active&ssui=on
